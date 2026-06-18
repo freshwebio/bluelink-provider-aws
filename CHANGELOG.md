@@ -2,12 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.1.1] - 2026-04-08
-
-### Bug Fixes
-
-- Bump for initial 0.1.1 release([2229cd4](https://github.com/newstack-cloud/bluelink-provider-aws/commit/2229cd4df43ebb2ccabc9d24997ea033099d45a9))
-## [0.1.0] - 2026-04-08
+## [0.1.0] - 2026-06-18
 
 ### Bug Fixes
 
@@ -25,6 +20,11 @@ All notable changes to this project will be documented in this file.
 - Force next release as 0.2.0([13efd52](https://github.com/newstack-cloud/bluelink-provider-aws/commit/13efd5225d953547dfd2934285574abd9160bbe0))
 - Update docs to get first proper release([c00a0fc](https://github.com/newstack-cloud/bluelink-provider-aws/commit/c00a0fc32173d77f588caa17faba568018d5ab99))
 - Force bump to 0.1.1([6aab365](https://github.com/newstack-cloud/bluelink-provider-aws/commit/6aab365bb343c65fcd5dd9bd3046d466d599593d))
+- Bump for initial 0.1.1 release([2229cd4](https://github.com/newstack-cloud/bluelink-provider-aws/commit/2229cd4df43ebb2ccabc9d24997ea033099d45a9))
+
+### Dependencies
+
+- Bump up bluelink libs([12c34f6](https://github.com/newstack-cloud/bluelink-provider-aws/commit/12c34f6e98b71f46359c8e818d7dd55173a1ef46))
 
 ### Features
 
@@ -64,6 +64,8 @@ All notable changes to this project will be documented in this file.
 - Add version file to bundle plugin version in code at build time([603a93d](https://github.com/newstack-cloud/bluelink-provider-aws/commit/603a93da9a543a5913f9a8429d4f5cb65bf8db57))
 - Bundle build-time version into plugin metadata([b4c72f6](https://github.com/newstack-cloud/bluelink-provider-aws/commit/b4c72f6fcb1261da20268ae20db2a6bbd5b9b7f8))
 - Add lambda function ddb table links and inter-service link structure([42d7a21](https://github.com/newstack-cloud/bluelink-provider-aws/commit/42d7a213fc2702facf866b9533cf41994eccd5a2))
+- Add cardinality constraint to function signing config link([4aeccf8](https://github.com/newstack-cloud/bluelink-provider-aws/commit/4aeccf81306c983fde4fc7b8efa29adcc5797c2b))
+- Add cardinality constraint to source queue to dlq link([807d799](https://github.com/newstack-cloud/bluelink-provider-aws/commit/807d7999ffaeb6dba9b879f9f1ec0c8d88e01681))
 
 ### Refactoring
 
